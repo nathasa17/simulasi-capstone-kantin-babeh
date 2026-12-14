@@ -41,12 +41,12 @@ Pasien yang sama pada replikasi yang sama memakai kebutuhan layanan yang sama di
 
 ## Rencana V&V (minimal tiga dilakukan di minggu 14)
 
-| ID | Teknik | Ekspektasi (ditulis sebelum run) | Bukti |
-|---|---|---|---|
-| V1 | Trace manual (verification) | Satu petugas, kedatangan (0, 1, 2), layanan (4, 4, 4): mulai (0, 4, 8), selesai (4, 8, 12), wait (0, 3, 6) | Tabel input, hitungan manual, log |
-| V2 | Consistency (verification) | Pasien masuk = pasien selesai; datang <= mulai <= selesai; wait >= 0; petugas sibuk <= jumlah petugas | Assertion dan output pemeriksaan |
-| V3 | Extreme condition | Beban sangat ringan: antrean hampir nol. Beban sangat berat pada 1 petugas: antrean tumbuh | Input, hasil, interpretasi |
-| V4 | Tinjauan/face validation (validation) | Kewajaran alur dan asumsi ditinjau; keterbatasan peninjau dicatat | Identitas peninjau dan catatan |
+| Teknik | Rencana uji dan ekspektasi (ditulis sebelum run) | Bukti yang disimpan |
+|---|---|---|
+| Trace/manual (verification) | Satu petugas, kedatangan (0, 1, 2), layanan (4, 4, 4); mulai (0, 4, 8), selesai (4, 8, 12), wait (0, 3, 6) dihitung tangan lalu dibandingkan dengan log. | Tabel input, hitungan manual, log |
+| Consistency (verification) | Jumlah pasien masuk sama dengan yang selesai; datang <= mulai <= selesai; wait tidak negatif; petugas sibuk tidak melebihi kapasitas. | Assertion dan output pemeriksaan |
+| Extreme condition | Beban sangat ringan menghasilkan antrean hampir nol; beban sangat berat pada 1 petugas menghasilkan antrean tumbuh. | Input, hasil, interpretasi |
+| Tinjauan mandiri kewajaran model (validation terbatas) | Penulis meninjau kewajaran alur, asumsi, dan parameter input terhadap pengetahuan umum tentang antrean pendaftaran. Pertanyaan yang diperiksa: apakah alur datang, antre, dilayani, selesai sesuai proses pendaftaran; apakah beban (kedatangan tiap 5 menit, layanan 7 menit) masuk akal sebagai gambaran hipotetis; dan apakah hasil di tiap skenario bergerak searah logika (lebih banyak petugas, waktu tunggu tidak naik). Keterbatasan: peninjau adalah penulis sendiri sehingga tidak independen, dan bukan ahli proses klinik. | Daftar pertanyaan tinjauan beserta jawaban dan tanggalnya di docs/vv.md. Bila ada, masukan dari sesi feedback kelas ditambahkan. |
 
 ## Batas klaim
 
