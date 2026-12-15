@@ -1,7 +1,0 @@
-id,nama,n_petugas,arrival_mean,service_mean,service_sd,horizon,n_rep,base_seed,threshold,target,tarif
-A,Baseline 1 petugas,1,5.0,7.0,3.0,240,30,2026,10,0.90,100000
-B,2 petugas,2,5.0,7.0,3.0,240,30,2026,10,0.90,100000
-C,3 petugas,3,5.0,7.0,3.0,240,30,2026,10,0.90,100000
-S_A,Sensitivitas kedatangan +20% 1 petugas,1,4.1667,7.0,3.0,240,30,2026,10,0.90,100000
-S_B,Sensitivitas kedatangan +20% 2 petugas,2,4.1667,7.0,3.0,240,30,2026,10,0.90,100000
-S_C,Sensitivitas kedatangan +20% 3 petugas,3,4.1667,7.0,3.0,240,30,2026,10,0.90,100000
