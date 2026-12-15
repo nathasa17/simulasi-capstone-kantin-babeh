@@ -66,7 +66,7 @@ Status: **Siap lanjut ke Laporan Akhir Minggu 15.** Seluruh bukti V&V (V1–V4),
    - `C - B` (2 ke 3 petugas): KPI utama naik +10,33 pp (CI: +6,50 s.d. +14,16 pp); mean wait turun -3,07 menit (CI: -3,73 s.d. -2,41 menit). Tidak memuat nol.
 2. **Penanganan Skenario B (2 petugas):**
    - Pada R = 30, KPI utama Skenario B adalah 89,23% dengan CI 95% [85,23%; 93,23%] (half-width ±4,00%) dan P90 wait 10,18 menit. Karena CI memuat 90%, bukti belum cukup untuk memastikan 2 petugas memenuhi target.
-   - *(Jika Anda sudah menjalankan ulang `n_rep = 200` di `config/scenarios.csv`, ganti baris ini dengan angka aktual dari `results/summary.csv` terbaru Anda.)*
+   - Jumlah replikasi akhir ditetapkan pada R = 30 (half-width CI ±4,00%). Karena CI masih memuat target 90% dan pada uji sensitivitas (+20%) kinerjanya turun jauh di bawah target (71,11%), disimpulkan bahwa bukti belum cukup untuk menyatakan 2 petugas memenuhi target.
 3. **Uji sensitivitas (kedatangan +20%, rata-rata pasien naik dari 48,47 ke 57,07 per shift):**
    - Kinerja 2 petugas (`S_B`) anjlok -18,12 pp menjadi 71,11% (CI: 63,20%–79,02%) dengan utilisasi 79,97% dan P90 wait 16,03 menit, sehingga **tidak memenuhi target**.
    - Kinerja 3 petugas (`S_C`) hanya turun -0,92 pp menjadi 98,64% (CI: 97,39%–99,88%) dengan utilisasi 54,69% dan P90 wait 3,68 menit, sehingga **tetap memenuhi target**. Selisih `S_C - S_B` mencapai +27,53 pp (CI: +19,88 s.d. +35,17 pp).
