@@ -4,7 +4,7 @@ Status: **Minggu 12, rancangan.** Model belum diimplementasikan.
 
 ## Alur proses
 
-![alur pendaftaran pasien.drawio](alur pendaftaran pasien.drawio.png)
+![alur pendaftaran pasien.drawio.png]
 
 Alur: pasien tiba (t < 240 menit) → masuk antrean FIFO → petugas tersedia? Jika ya, mulai dilayani (catat waktu mulai; wait = mulai - tiba) → durasi layanan (acak) → selesai didaftarkan (catat waktu selesai; petugas bebas). Jika tidak, pasien menunggu di antrean sampai petugas bebas.
 
