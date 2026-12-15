@@ -1,0 +1,11 @@
+pasangan,kpi,mean_selisih,ci_lo,ci_hi,memuat_nol
+B - A,p_wait_le_thr,0.7565,0.7094,0.8037,False
+B - A,mean_wait,-53.4314,-61.4912,-45.3715,False
+C - B,p_wait_le_thr,0.1033,0.065,0.1416,False
+C - B,mean_wait,-3.0668,-3.728,-2.4056,False
+C - A,p_wait_le_thr,0.8598,0.8234,0.8962,False
+C - A,mean_wait,-56.4982,-65.0199,-47.9764,False
+S_B - S_A,p_wait_le_thr,0.6226,0.5444,0.7007,False
+S_B - S_A,mean_wait,-77.9139,-87.4999,-68.328,False
+S_C - S_B,p_wait_le_thr,0.2753,0.1988,0.3517,False
+S_C - S_B,mean_wait,-6.0065,-7.469,-4.544,False
