@@ -1,6 +1,6 @@
 # Progress Report Minggu 13
 
-Versi kode: [isi commit hash atau tanggal snapshot]. Seed dasar 2026; seed replikasi ke-r = 2026 + r.
+Versi kode: snapshot 15 Desember 2026 (commit hash dicantumkan di pengumpulan LMS). Seed dasar 2026; seed replikasi ke-r = 2026 + r.
 
 ## Bukti yang tersedia
 
