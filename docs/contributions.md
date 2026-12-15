@@ -25,12 +25,6 @@ Tugas ini dikerjakan secara individu. Berkas ini mencatat hasil kerja, bukti di 
 |---|---|---|---|---|
 | [tanggal] | [nama atau inisial, peran] | [mis. alur dan asumsi] | [ringkas masukan] | [perubahan yang dibuat] |
 
-Jika belum ada review dari orang lain, baris di atas dibiarkan kosong; tinjauan mandiri dicatat di docs/vv.md. Peninjau bukan petugas klinik, sehingga masukan bersifat kewajaran umum, bukan persetujuan operator nyata.
-
-## Sumber dan bantuan
-
-- Materi dan panduan capstone dari dosen mata kuliah Simulasi Sistem.
-- Bantuan AI: [digunakan / tidak digunakan] untuk [menyusun kerangka dokumen]. Cara memeriksa: [dibandingkan dengan panduan dosen dan materi kuliah; angka dan asumsi dipilih dan dipahami sendiri].
 
 ## Rencana pembaruan
 
