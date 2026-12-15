@@ -1,0 +1,6 @@
+id,teknik,input,ekspektasi,aktual,status,catatan
+V1a,Trace manual,"1 petugas, datang (0,1,2), layanan (4,4,4)","mulai (0, 4, 8), selesai (4, 8, 12), wait (0, 3, 6)","mulai (0.0, 4.0, 8.0), selesai (4.0, 8.0, 12.0), wait (0.0, 3.0, 6.0)",PASS,
+V1b,Trace manual,"2 petugas, datang (0,1,2), layanan (4,4,4)","mulai (0, 1, 4), selesai (4, 5, 8), wait (0, 0, 2)","mulai (0.0, 1.0, 4.0), selesai (4.0, 5.0, 8.0), wait (0.0, 0.0, 2.0)",PASS,
+V2,Consistency,180 kombinasi skenario x replikasi dari results/log_pasien.csv,Semua pemeriksaan tanpa pelanggaran (jumlah pelanggaran = 0),"pelanggaran: {'konservasi': 0, 'urutan_waktu': 0, 'wait_negatif': 0, 'service_nonpositif': 0, 'kapasitas': 0, 'fifo': 0}",PASS,
+V3a,Extreme condition,"Kedatangan rata-rata 60 menit, 2 petugas, 30 replikasi","mean proporsi wait<=10 >= 0,99 dan mean wait <= 0,5 menit",mean proporsi 1.0000; mean wait 0.0070 menit,PASS,
+V3b,Extreme condition,"Kedatangan rata-rata 2 menit, 1 petugas, 30 replikasi","mean proporsi wait<=10 <= 0,10 dan mean antrean maksimum >= 30",mean proporsi 0.0250; mean antrean maksimum 84.67,PASS,
