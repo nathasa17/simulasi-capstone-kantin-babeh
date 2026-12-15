@@ -28,5 +28,3 @@ Alur: pasien tiba (t < 240 menit) → masuk antrean FIFO → petugas tersedia? J
 ## Kapan KPI dicatat
 
 Wait dicatat saat pasien mulai dilayani, lalu KPI dihitung setelah drain selesai: proporsi pasien dengan wait <= 10 menit dari seluruh pasien yang dilayani pada replikasi tersebut.
-
-Berkas sumber diagram: `alur-proses-pendaftaran-klinik.drawio` (opsional, disimpan di laptop atau repo).
